@@ -1,6 +1,6 @@
 # Hey, I'm Husam 👋
 
-**System manager · Cloud & Infrastructure specialist · Automation nerd** — based in London 🇬🇧
+**System manager · Cloud & Infrastructure specialist · Automation nerd** based in London 🇬🇧
 
 I spend my days keeping systems running and automating the boring parts. In my free time I build things I'd want myself, mostly in C#/.NET, and release them for free.
 
